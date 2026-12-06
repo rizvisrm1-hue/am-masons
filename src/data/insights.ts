@@ -22,6 +22,18 @@ export const insightsIntro = [
 
 export const insights: Insight[] = [
   {
+    id: "ai-in-physical-security-starts-with-a-simpler-stack",
+    title: "AI in Physical Security Starts With a Simpler Stack",
+    slug: "ai-in-physical-security-starts-with-a-simpler-stack",
+    metaTitle: "AI in Physical Security: Simplify the Stack, Integrate at PSIM",
+    metaDescription: "Why AI video analytics added as another layer makes security harder to run, why enterprise IT pushes back, and why integration at the PSIM or unified platform level will win.",
+    date: "19 Jan 2027",
+    thumbnail: "/images/insights/ai-physical-security.webp",
+    author: "Syed Rashid Masood Rizvi",
+    excerpt:
+      "AI analytics in physical security is genuinely useful. The problem is the way most of it arrives: as another layer...",
+  },
+  {
     id: "real-estate-accounting-explained",
     title: "Real Estate Accounting, Explained by Someone Who Doesn't Enjoy It",
     slug: "real-estate-accounting-explained",

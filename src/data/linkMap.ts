@@ -9,6 +9,7 @@ const FRACTIONAL = "fractional-head-of-real-estate-workplace";
 const STANDARDS = "operating-standards-governance-frameworks";
 
 export const insightOfferings: Record<string, string[]> = {
+  "ai-in-physical-security-starts-with-a-simpler-stack": ["physical-security-strategy-assurance", FRACTIONAL],
   "real-estate-accounting-explained": [FRACTIONAL, "workplace-direction-alignment"],
   "you-bought-the-company-you-also-bought-its-leases": ["workplace-direction-alignment", FRACTIONAL],
   "you-cut-the-headcount-you-kept-the-floors": ["space-effectiveness-audit", "workplace-direction-alignment"],

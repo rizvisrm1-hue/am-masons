@@ -22,6 +22,18 @@ export const insightsIntro = [
 
 export const insights: Insight[] = [
   {
+    id: "ai-in-workplace-strategy-and-facilities-management",
+    title: "AI in Workplace Strategy and Facilities Management",
+    slug: "ai-in-workplace-strategy-and-facilities-management",
+    metaTitle: "AI in Workplace Strategy and FM: Where It Adds Value Today",
+    metaDescription: "Where AI delivers real value in workplace and facilities management, from lease abstraction and occupancy to service requests and digital twins, and why it still needs expert checking.",
+    date: "5 Jan 2027",
+    thumbnail: "/images/insights/ai-workplace-fm.webp",
+    author: "Syed Rashid Masood Rizvi",
+    excerpt:
+      "Every day brings a new AI product for workplace and facilities management, usually sold as a way to do the same work with less time and fewer people...",
+  },
+  {
     id: "real-estate-accounting-explained",
     title: "Real Estate Accounting, Explained by Someone Who Doesn't Enjoy It",
     slug: "real-estate-accounting-explained",

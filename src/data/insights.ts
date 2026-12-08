@@ -22,6 +22,18 @@ export const insightsIntro = [
 
 export const insights: Insight[] = [
   {
+    id: "every-company-has-an-asset-list",
+    title: "Every Company Has an Asset List. Few Have an Asset Register.",
+    slug: "every-company-has-an-asset-list",
+    metaTitle: "Asset Register vs Asset List: What to Hold and How Far to Go",
+    metaDescription: "What an asset register should hold, why finance and facilities records drift apart, and the five maturity levels from spreadsheet to CMMS, RFID and digital twin.",
+    date: "8 Dec 2026",
+    thumbnail: "/images/insights/asset-register.webp",
+    author: "Syed Rashid Masood Rizvi",
+    excerpt:
+      "Ask a facilities team for its asset register and you will usually get a file. Ask when it was last checked against the building and the answer gets vaguer...",
+  },
+  {
     id: "real-estate-accounting-explained",
     title: "Real Estate Accounting, Explained by Someone Who Doesn't Enjoy It",
     slug: "real-estate-accounting-explained",
